@@ -23,6 +23,10 @@ you should not use the **onBindViewHolder** method, instead you will be forced t
 2. getItemAtPosition: return the item at the position passed as a parameter
 3. getViewType: return the view type for a position passed as a parameter
 
+If you want to create a list of ViewModel as your dataset you can use the class **ChildViewModel**
+
+The **ChildViewModel** just make the onCleared method as public, so just call it on the parent viewModel onCleared 
+method.
 ### LifeCycleListAdapter
 
 This abstract class calls the correct methods of the LifeCycleOwner
