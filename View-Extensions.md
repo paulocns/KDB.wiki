@@ -5,8 +5,8 @@ This method set the onClickListener on this view and calls the function received
 ### visible
 Receives a boolean.
 
-This method set the visibility to **VISIBLE** or to **INVISIBLE** according to the boolean received
+This property set the visibility to **VISIBLE** or to **INVISIBLE** according to the boolean received
 ### present
 Receives a boolean.
 
-This method set the visibility to **VISIBLE** or to **GONE** according to the boolean received
+This property set the visibility to **VISIBLE** or to **GONE** according to the boolean received
